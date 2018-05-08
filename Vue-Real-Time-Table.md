@@ -9,4 +9,5 @@ The backend selected was Python Flask with websockets support.
 - Server to subscribe to internal streaming data provider such as Apache Storm, ZMQ, AMPS or maybe other websites
 - Security support and authentication
 
+Feel free to create a pull request, if there are questions or comments please cotnact me at jcalahor@yahoo.com
 
